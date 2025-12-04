@@ -1,4 +1,4 @@
-# 🖥️ Documentação: Criação e Troubleshooting de Servidor LAMP no Amazon EC2 via AWS CLI
+# 🖥 Documentação: Criação e Troubleshooting de Servidor LAMP no Amazon EC2 via AWS CLI
 
 Este repositório contém minha documentação prática do processo de criação, configuração e solução de problemas de uma instância EC2 com uma pilha **LAMP (Linux, Apache, MariaDB e PHP)**, utilizando a **AWS CLI**, como parte das atividades do programa **AWS re/Start – Escola da Nuvem ☁️**.
 
@@ -36,11 +36,9 @@ Durante o laboratório, implementei totalmente uma aplicação web funcional em 
 `ec2-lamp-aws-cli-lab`
 
 ```
+├── cafe-app/
 ├── imagens/
 ├── scripts/
-│   ├── create-lamp-instance-v2.sh
-│   └── create-lamp-instance-userdata-v2.txt
-├── cafe-app/
 └── README.md
 ```
 
